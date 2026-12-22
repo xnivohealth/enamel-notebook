@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xnivohealth.github.io/enamel-notebook/sitemap.xml
